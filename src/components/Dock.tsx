@@ -17,7 +17,7 @@ export function Dock() {
       <a href="#" className="p-3 rounded-xl text-silver hover:text-magic-blue hover:bg-magic-blue/10 transition-all duration-300 group">
         <MessageCircle className="w-5 h-5 group-hover:scale-110 group-hover:animate-pulse transition-transform" />
       </a>
-      <a href="#" className="p-3 rounded-xl text-silver hover:text-magic-blue hover:bg-magic-blue/10 transition-all duration-300 group">
+      <a href="mailto:contacto@aurnemdynamics.com" className="p-3 rounded-xl text-silver hover:text-magic-blue hover:bg-magic-blue/10 transition-all duration-300 group">
         <Mail className="w-5 h-5 group-hover:scale-110 group-hover:animate-pulse transition-transform" />
       </a>
       <a href="#" className="p-3 rounded-xl text-silver hover:text-magic-blue hover:bg-magic-blue/10 transition-all duration-300 group">
@@ -26,7 +26,7 @@ export function Dock() {
       
       <div className="w-[1px] h-8 bg-silver/20 mx-2" />
       
-      <a href="#" className="flex items-center gap-2 px-6 py-3 rounded-xl bg-magic-blue/10 text-magic-blue border border-magic-blue/30 hover:bg-magic-blue hover:text-white hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all duration-300 font-sans font-semibold tracking-wide text-sm">
+      <a href="#contact" className="flex items-center gap-2 px-6 py-3 rounded-xl bg-magic-blue/10 text-magic-blue border border-magic-blue/30 hover:bg-magic-blue hover:text-white hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all duration-300 font-sans font-semibold tracking-wide text-sm">
         <Calendar className="w-4 h-4" />
         RESERVAR AGENDA
       </a>

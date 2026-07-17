@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Hero } from './components/Hero';
 import { Manifesto } from './components/Manifesto';
 import { Services } from './components/Services';
+import { Projects } from './components/Projects';
+import { ContactSection } from './components/ContactSection';
 import { Terminal } from './components/Terminal';
 import { Chat } from './components/Chat';
 import { useAudioDrone } from './hooks/useAudioDrone';
@@ -23,7 +25,9 @@ export default function App() {
       />
       <Manifesto />
       <Services />
+      <Projects />
       <Terminal />
+      <ContactSection />
       <Chat isOpen={isChatOpen} onClose={() => setIsChatOpen(false)} />
       <Dock />
     </div>
